@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://unorthodoxai.com
+
+# Sitemaps
+Sitemap: https://unorthodoxai.com/sitemap.xml
